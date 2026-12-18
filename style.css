@@ -131,3 +131,44 @@ footer p {
     gap: 12px;
   }
 }
+
+/* Блок із темами курсу та зображенням */
+.topics-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.topics-box {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.topics-box ul {
+    padding-left: 25px;
+    line-height: 1.8;
+}
+
+.topics-image {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Адаптація для телефонів */
+@media (max-width: 700px) {
+    .topics-container {
+        flex-direction: column;
+    }
+
+    .topics-image {
+        width: 100%;
+        max-width: 280px;
+    }
+}
