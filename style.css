@@ -1,0 +1,133 @@
+
+/* Загальні налаштування */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e9edf2;
+  color: #263445;
+}
+
+/* Шапка сайту */
+header {
+  background-color: #29445f;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+}
+
+header p {
+  margin-bottom: 25px;
+}
+
+/* Навігація */
+nav {
+  background-color: #3b5d7c;
+  padding: 12px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Основний вміст */
+main {
+  max-width: 1100px;
+  margin: 25px auto;
+  padding: 0 15px;
+  display: flex;
+  gap: 20px;
+}
+
+article,
+aside {
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+article {
+  flex: 2;
+}
+
+aside {
+  flex: 1;
+}
+
+h2 {
+  color: #29445f;
+  margin-top: 0;
+}
+
+section {
+  margin-bottom: 35px;
+}
+
+section:last-child {
+  margin-bottom: 0;
+}
+
+p,
+li {
+  line-height: 1.6;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+a {
+  color: #2869a3;
+}
+
+a:hover {
+  color: #173e65;
+}
+
+/* Підвал */
+footer {
+  background-color: #29445f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+footer p {
+  margin: 5px;
+}
+
+/* Для вузьких екранів */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
